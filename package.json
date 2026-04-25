@@ -1,0 +1,11 @@
+{
+  "name": "gutu-lib-editor-bridge",
+  "private": true,
+  "type": "module",
+  "workspaces": ["framework/libraries/*"],
+  "scripts": {
+    "build": "bun run --cwd framework/libraries/editor-bridge build",
+    "typecheck": "bun run --cwd framework/libraries/editor-bridge typecheck",
+    "test": "bun run --cwd framework/libraries/editor-bridge test"
+  }
+}
